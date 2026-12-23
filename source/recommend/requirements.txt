@@ -1,0 +1,16 @@
+# MeetBalance 추천 서버에 필요한 Python 패키지
+
+# 추천 API를 구현하는 웹 프레임워크
+fastapi
+
+# FastAPI 애플리케이션 실행 서버
+uvicorn
+
+# 기존 MySQL 데이터베이스 연결
+pymysql
+
+# PHP 인증 서버와 Redis 로그인 세션 공유
+redis
+
+# PHP의 Redis 세션에 저장된 직렬화 데이터를 Python에서 해석
+phpserialize

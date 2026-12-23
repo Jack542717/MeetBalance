@@ -1,0 +1,28 @@
+# MeetBalance 1.8 프론트엔드
+# 순수 HTML, CSS, JavaScript 기반 멀티페이지 웹사이트
+FROM nginx:1.27-alpine
+
+# Nginx 기본 페이지 제거
+RUN rm -rf /usr/share/nginx/html/*
+
+# 1.8 메인 홈페이지
+COPY index-v1.8.html /usr/share/nginx/html/index.html
+
+# 역할별 독립 페이지
+COPY leader.html /usr/share/nginx/html/leader.html
+COPY participant.html /usr/share/nginx/html/participant.html
+COPY recommend.html /usr/share/nginx/html/recommend.html
+
+# 1.8 전용 스타일 및 JavaScript
+COPY style-v1.8.css /usr/share/nginx/html/style-v1.8.css
+COPY app-v1.8.js /usr/share/nginx/html/app-v1.8.js
+
+# HTTP 서비스 포트
+EXPOSE 80
+
+# Nginx 실행
+CMD ["nginx", "-g", "daemon off;"]
+
+# API 프록시 설정 및 정적 파일 읽기 권한
+COPY nginx-test-v1.8.conf /etc/nginx/conf.d/default.conf
+RUN chmod 644 /usr/share/nginx/html/*

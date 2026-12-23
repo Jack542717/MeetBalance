@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MeetBalance 모임 장소 추천 결과">
+    <title>추천 장소 TOP 3 | MeetBalance</title>
+    <link rel="stylesheet" href="style-v1.8.css">
+    <script src="app-v1.8.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo">Meet<span>Balance</span></a>
+        <nav aria-label="주요 메뉴">
+            <a href="index.html">홈</a>
+            <a href="leader.html">모임장</a>
+            <a href="participant.html">참가자</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="content-section recommendation-page">
+            <div class="section-heading">
+                <p class="eyebrow">SMART RECOMMENDATIONS</p>
+                <h1>추천 장소 TOP 3</h1>
+                <p>모두의 이동거리를 줄이는 효율성과 누구도 너무 멀리 가지 않는 공정성을 비교해 보세요.</p>
+            </div>
+
+            <div class="recommendation-toolbar">
+                <a class="button secondary" href="leader.html">모임장으로 돌아가기</a>
+            </div>
+
+            <div id="recommendation-app" class="recommendation-content" aria-live="polite">
+                <div class="panel">
+                    <p>추천 결과를 불러오는 중입니다...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 MeetBalance · 모두를 위한 만남의 중심</p>
+    </footer>
+</body>
+</html>
