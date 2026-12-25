@@ -7,8 +7,7 @@
 ### 1. 메인 홈페이지 
 ![MeetBalance 메인 홈페이지](images/13-home-redesign.webp)
 
-로컬 실행 화면입니다. [기존 과제 시연 홈 화면 보기](images/01-home.png)
-
+로컬 실행 화면입니다.
 ### 2. 모임장 로그인
 ![로그인](images/02-login.png)
 
