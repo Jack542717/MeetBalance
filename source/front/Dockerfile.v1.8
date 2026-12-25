@@ -15,6 +15,8 @@ COPY recommend.html /usr/share/nginx/html/recommend.html
 
 # 1.8 전용 스타일 및 JavaScript
 COPY style-v1.8.css /usr/share/nginx/html/style-v1.8.css
+COPY home-v1.9.css /usr/share/nginx/html/home-v1.9.css
+COPY subway-network.webp /usr/share/nginx/html/subway-network.webp
 COPY app-v1.8.js /usr/share/nginx/html/app-v1.8.js
 
 # HTTP 서비스 포트
@@ -26,3 +28,4 @@ CMD ["nginx", "-g", "daemon off;"]
 # API 프록시 설정 및 정적 파일 읽기 권한
 COPY nginx-test-v1.8.conf /etc/nginx/conf.d/default.conf
 RUN chmod 644 /usr/share/nginx/html/*
+
